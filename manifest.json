@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "johnkattenhorn.twingate",
+  "name": "Twingate",
+  "version": "1.0.0",
+  "author": "John Kattenhorn",
+  "license": "MIT",
+  "description": "Show Twingate zero-trust VPN status in the Omarchy bar and connect or disconnect with one click.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Twingate",
+    "description": "Twingate VPN status and one-click connect/disconnect",
+    "category": "Network",
+    "allowMultiple": false,
+    "defaultSection": "right",
+    "aliases": [
+      "twingate",
+      "vpn",
+      "ztna"
+    ],
+    "defaults": {
+      "pollIntervalSec": 10
+    },
+    "schema": [
+      {
+        "key": "pollIntervalSec",
+        "type": "integer",
+        "label": "Status check interval (seconds)",
+        "description": "How often to poll twingate status in the background",
+        "min": 5,
+        "max": 120,
+        "step": 5,
+        "defaultValue": 10
+      }
+    ]
+  }
+}

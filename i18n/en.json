@@ -1,0 +1,21 @@
+{
+  "title": "Twingate",
+  "status.online": "Connected",
+  "status.offline": "Disconnected",
+  "status.connecting": "Connecting…",
+  "status.disconnecting": "Disconnecting…",
+  "status.authenticating": "Sign-in required",
+  "status.missing": "Twingate CLI not installed",
+  "status.unknown": "Unknown",
+  "action.connect": "Connect",
+  "action.disconnect": "Disconnect",
+  "action.refresh": "Refresh",
+  "resources.heading": "Resources",
+  "tooltip.online": "Twingate: Connected (%1)\nLeft-click: details · Right-click: disconnect",
+  "tooltip.onlineNoNet": "Twingate: Connected\nLeft-click: details · Right-click: disconnect",
+  "tooltip.offline": "Twingate: Disconnected\nLeft-click: details · Right-click: connect",
+  "tooltip.missing": "Twingate CLI not installed (yay -S twingate)",
+  "tooltip.busy": "Twingate: %1",
+  "hint.rightClick": "Right-click bar icon to quick-toggle",
+  "hint.install": "Install with: yay -S twingate && sudo twingate setup"
+}
